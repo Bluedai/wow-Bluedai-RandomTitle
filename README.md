@@ -17,6 +17,9 @@ RandomTitle allows you to change your WoW character's title at every login or on
 
 ### Version History
 
+**0.4.20 - 05.12.2026
+- compatibility with WoW 12.1.7 and 1.60.01 ( WoW Forever)
+
 **0.4.19 - 06.09.2026
 - compatibility with WoW 12.1.5
 
